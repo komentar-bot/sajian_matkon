@@ -139,10 +139,18 @@
 }
 
 % Creating centering notes
-\newcommand{\notes}[1]{\note{\vfill
-		%    \begin{center}
+\newcommand{\noc}[2]{\note<{#1}>{\vfill
+		   \begin{center}
 		{#1}
-		%    \end{center}
+		   \end{center}
+		\vfill
+	}}
+
+% Itemize  notes
+    \newcommand{\nit}[2]{\note<{#1}>[itemize]{\vfill
+		   \begin{center}
+		{#2}
+		   \end{center}
 		\vfill
 	}}
 
